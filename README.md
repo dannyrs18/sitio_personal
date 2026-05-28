@@ -34,6 +34,41 @@ El archivo SQL se encuentra en:
 database/schema.sql
 ```
 
+## Estructura de Carpetas
+
+```text
+catalogo_personal/
+├── actions/
+│   ├── captcha.php
+│   ├── logout_admin.php
+│   ├── procesar_admin.php
+│   └── procesar_contacto.php
+├── config/
+│   └── db.php
+├── database/
+│   └── schema.sql
+├── partials/
+│   ├── footer.php
+│   └── header.php
+├── public/
+│   ├── css/
+│   │   ├── contacto.css
+│   │   ├── mensajes.css
+│   │   ├── perfil.css
+│   │   └── style.css
+│   ├── img/
+│   │   └── perfil.jpeg
+│   └── js/
+│       └── contacto.js
+├── views/
+│   ├── contacto.php
+│   ├── login_admin.php
+│   ├── mensajes.php
+│   └── perfil.php
+├── index.php
+└── README.md
+```
+
 ## Enlace del Hosting
 
 ```text
