@@ -1,0 +1,18 @@
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.contact-detail i {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+.captcha-img {
+    width: 170px;
+    height: 58px;
+    border: 1px solid #d9e1ee;
+    border-radius: 8px;
+}

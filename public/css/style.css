@@ -1,0 +1,75 @@
+:root {
+    --primary: #21314f;
+    --gold: #d6a84f;
+    --gold-dark: #b88a35;
+}
+
+body {
+    color: #1f2933;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background: var(--primary);
+}
+
+.navbar {
+    min-height: 72px;
+}
+
+.nav-link {
+    color: #fff;
+    font-weight: 600;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+.hero-card {
+    background: var(--primary);
+    color: #fff;
+}
+
+.clean-card,
+.profile-card {
+    background: #fff;
+    box-shadow: 0 14px 34px rgba(23, 35, 58, 0.1);
+}
+
+.card {
+    border-radius: 8px;
+}
+
+/* utilitarios */
+
+.btn-gold {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #1d2535;
+    font-weight: 700;
+}
+
+.btn-gold:hover {
+    background: var(--gold-dark);
+    border-color: var(--gold-dark);
+    color: white;
+}
+
+.section-label {
+    color: var(--gold-dark);
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.form-control:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.2rem rgba(214, 168, 79, 0.2);
+}
